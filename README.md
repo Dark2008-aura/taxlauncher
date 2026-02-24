@@ -1,3 +1,3 @@
 # Tax Launcher 
  
-Sistema di gestione giochi con auto-update integrato. 
+Game launcher with auto-update support. 
